@@ -107,11 +107,30 @@ for name,body in COLOURS:
 hdr+=[f'#define CART_W {CART_W}',f'#define CART_H {CART_H}',f'#define CART_WIN_X {CART_WIN[0]}',f'#define CART_WIN_Y {CART_WIN[1]}',
       f'#define CART_WIN_W {CART_WIN[2]}',f'#define CART_WIN_H {CART_WIN[3]}']
 hdr.append('#define CART_SPRITE_NAMES ' + ', '.join(f'"rom:/lib-cart-{n}.sprite"' for n,_ in COLOURS))
-specs=[('lib-disk.png',59,80,SEL,(20,40,57,29),'lib-disk-sel.png',None,False),
-       ('lib-disk.png',59,80,TILE,(20,40,57,29),'lib-disk-small.png',None,False)]
-for src,w,h,bg,win,name,fixed,lines in specs:
-    r=bake(src,w,h,bg,win,name,fixed,lines)
+# Disks: the master (lib-disk.png, 96x98, true proportions) has a see-through label window the
+# shape of a real 64DD label (1.77:1, rounded corners). Baked at 73x100, which shows square on
+# the TV; the label (or blank grey) is drawn first and the disk over it, like the carts.
+DISK_W, DISK_H = 73, 100
+DISK_SRC_WIN = (21, 37, 55, 31)     # x, y, w, h in the master
+def bake_disk(bg, name):
+    im=Image.open('lib-disk.png').convert('RGBA'); sw,sh=im.size; S=8
+    big=im.resize((sw*S,sh*S),Image.NEAREST)
+    body=im.getpixel((10,50))
+    col=Image.new('RGBA',big.size,body); col.alpha_composite(big)
+    colour=col.resize((DISK_W,DISK_H),Image.BOX).convert('RGB')
+    shape=big.split()[3].resize((DISK_W,DISK_H),Image.BOX).point(lambda v: 255 if v>=128 else 0)
+    x0,y0,ww,hh=DISK_SRC_WIN
+    wx0=round(x0*DISK_W/sw); wy0=round(y0*DISK_H/sh); wx1=round((x0+ww)*DISK_W/sw); wy1=round((y0+hh)*DISK_H/sh)
+    out=Image.new('RGBA',(DISK_W,DISK_H),bg+(255,)); out.paste(colour,(0,0),shape)
+    px=out.load(); a=shape.load()
+    for j in range(wy0,wy1):
+        for i in range(wx0,wx1):
+            if a[i,j]==0: px[i,j]=(0,0,0,0)
+    out.save(name)
+    return (wx0, wy0, wx1-wx0, wy1-wy0)
+for bg,name in ((SEL,'lib-disk-sel.png'),(TILE,'lib-disk-small.png')):
+    r=bake_disk(bg,name)
     key=name[4:-4].upper().replace('-','_')
-    hdr+= [f'#define {key}_W {w}',f'#define {key}_H {h}',f'#define {key}_WIN_X {r[0]}',f'#define {key}_WIN_Y {r[1]}',f'#define {key}_WIN_W {r[2]}',f'#define {key}_WIN_H {r[3]}']
+    hdr+= [f'#define {key}_W {DISK_W}',f'#define {key}_H {DISK_H}',f'#define {key}_WIN_X {r[0]}',f'#define {key}_WIN_Y {r[1]}',f'#define {key}_WIN_W {r[2]}',f'#define {key}_WIN_H {r[3]}']
 hdr.append('#endif')
 open(sys.argv[1],'w').write('\n'.join(hdr)+'\n')

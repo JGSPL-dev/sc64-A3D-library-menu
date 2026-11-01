@@ -1,0 +1,861 @@
+# gameinfo v1 2026-10-31 - SC64 A3D Library Menu 1.6. Game details compiled from Nintendo64EVER (nintendo64ever.com) and community release lists; game codes checked against the No-Intro list (libretro-database).
+# Your own corrections go in /menu/gameinfo-local.db (same format), which is read after this file and wins.
+# key	developers	publishers	release	players	genre
+18F47B7F	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1999	4	Artistic
+6DBE4263	Param	Nintendo Co., Ltd.	2000	1	Strategy
+7E0FC3B6	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000	4	Futuristic racing
+97F0336E	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000	1	Artistic
+AA036D5D	Athena Co., Ltd.	Athena Co., Ltd.		1	Shoot 'em up
+B623FC3B	Param	Nintendo Co., Ltd.	1999	1	Strategy
+CDZJ	Athena Co., Ltd.	Athena Co., Ltd.	1998-06-26	1	Shoot 'em up
+CFZE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-10-26	4	Futuristic racing
+CFZJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-07-14	4	Futuristic racing
+CLBE	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1999-08-02	4	Party games
+CLBJ	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1998-12-14	4	Party games
+CP2J	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1999-04-30	4	3D Fighting
+CPSJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-08-01	2	3D Fighting
+CZLE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-11-23	1	Action-Adventure
+CZLJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-11-21	1	Action-Adventure
+D1D0C664	Media Factory, Inc.	Nintendo Co., Ltd.	2000	4	Golf
+D92F073F	Netfront Communications	Nintendo Co., Ltd.	1999	1	Miscellaneous
+DE84A6A6	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000	4	Artistic
+F0E168E0	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000	1	Artistic
+FC473DC9	HAL Laboratory, Inc.	Nintendo Co., Ltd.	2000	1	Management
+N07E	Eurocom Entertainment Software	Electronic Arts	2000-01-11	4	FPS
+N07P	Eurocom Entertainment Software	Electronic Arts	2000-12-08	4	FPS
+N22E	Midway Games, Inc.	Midway Home Entertainment, Inc.	2000-11-13	2	Boxing
+N2ME	Budcat Creations, LLC	Electronic Arts	2001-12-09	4	American football
+N2PE	Avalanche Software LLC	Midway Home Entertainment, Inc.	1999-03-31	3	Action
+N2PP	Avalanche Software LLC	Midway Home Entertainment, Inc.	1999-05-21	3	Action
+N2VE	Japan System Supply	Sunsoft	1999-04-14	1	Platforms
+N2VJ	Japan System Supply	Japan System Supply	1998-12-25	1	Platforms
+N2VP	Japan System Supply	Sunsoft	1999	1	Platforms
+N32E	The 3DO Company	The 3DO Company	2000-09-26	4	Action
+N3DJ	Epoch Co., Ltd.	Epoch Co., Ltd.	2000-07-28	1	Platforms-Adventure
+N3HE	Konami Osaka	Konami of America, Inc.	2000-06-09	4	Miscellaneous sports
+N3HJ	Konami Osaka	Konami of America, Inc.	2000-07-13	4	Miscellaneous sports
+N3HP	Konami Osaka	Konami of America, Inc.	2000-06-01	4	Miscellaneous sports
+N3PE	Electronic Arts Canada	Electronic Arts	1999-03-22	2	Baseball
+N3TE	Edge of Reality, Ltd.	Activision Publishing, Inc.	2002-08-20	2	Skateboard
+N4WE	Eurocom	Piko Interactive	2019-04-15	1	
+N4WZ	Eurocom	Piko Interactive	2019-04-15	1	
+N64J	Pandora Box Creative Office	Imagineer Co., Ltd.	1998-10-23	4	Party games
+N7IE	Electronic Arts Canada	Electronic Arts	1997	4	Football
+N7IP	Electronic Arts Canada	Electronic Arts	1997-03-01	4	Football
+N8IE	Electronic Arts Canada	Electronic Arts	1997-12-20	4	Football
+N8IJ	Electronic Arts Canada	Electronic Arts	1998-04-12	4	Football
+N8IP	Electronic Arts Canada	Electronic Arts	1997-12-20	4	Football
+N8ME	Electronic Arts Tiburon	Electronic Arts	1997-10-31	4	American football
+N8MP	Electronic Arts Tiburon	Electronic Arts	1997-12-01	4	American football
+N8WE	Electronic Arts Canada	Electronic Arts	1998-05-18	4	Football
+N8WP	Electronic Arts Canada	Electronic Arts	1998-05-18	4	Football
+N9BE	NuFX, Inc.	Electronic Arts	1998-10-11	4	Basketball
+N9BP	NuFX, Inc.	Electronic Arts	1998-12-01	4	Basketball
+N9CE	Stormfront Studios	Electronic Arts	1998-11-09	2	Car racing
+N9CP	Stormfront Studios	Electronic Arts	1998-11-01	2	Car racing
+N9FE	Electronic Arts Canada	Electronic Arts	1998-10-06	4	Football
+N9FP	Electronic Arts Canada	Electronic Arts	1998-12-08	4	Football
+N9HE	Electronic Arts Canada	Electronic Arts	1998-01-09	4	Ice hockey
+N9HP	Electronic Arts Canada	Electronic Arts	1998-11-30	4	Ice hockey
+N9ME	Electronic Arts Tiburon	Electronic Arts	1998-07-30	4	American football
+N9MP	Electronic Arts Tiburon	Electronic Arts	1999-01-01	4	American football
+NA2J	AKI Corporation	Asmik Ace Entertainment, Inc.	2000-01-28	4	Wrestling
+NABJ	Human Entertainment, Inc.	Human Entertainment, Inc.	1998-03-27	2	Skateboard
+NABP	Human Entertainment, Inc.	GAGA Communications Inc.	1998-11-01	2	Skateboard
+NACE	The 3DO Company	The 3DO Company	1999-10-13	4	Action
+NADE	Team17 Software Limited	Infogrames, Inc.	2000	4	Strategy
+NAFJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2001-04-14	1	Life simulation
+NAGE	Locomotive Co. Ltd.	ASCII Entertainment	1998-01-04	2	Futuristic racing
+NAGJ	Locomotive Co. Ltd.	ASCII Entertainment	1997-12-19	2	Futuristic racing
+NAGP	Locomotive Co. Ltd.	ASCII Entertainment	1998-05-01	2	Futuristic racing
+NAHE	Syrox Developments, Ltd.	Crave Entertainment	1999-12-14	4	Shoot 'em up
+NAIE	Digital Eclipse Software, Inc.	Midway Home Entertainment, Inc.	2000	1	Arcade
+NALE	HAL Laboratory, Inc.	Nintendo Co., Ltd.	1999-04-26	4	2D Fighting
+NALJ	HAL Laboratory, Inc.	Nintendo Co., Ltd.	1999-01-21	4	2D Fighting
+NALP	HAL Laboratory, Inc.	Nintendo of Europe GmbH	1999-11-19	4	2D Fighting
+NALU	HAL Laboratory, Inc.	Nintendo Co., Ltd.	1999-11-19	4	2D Fighting
+NAME	The 3DO Company	The 3DO Company	1999-09-30	4	Action
+NAMP	The 3DO Company	The 3DO Company	2000-04-14	4	Action
+NARD	Acclaim Studios London	Acclaim Entertainment, Inc.	2000-06-30	4	FPS
+NARE	Acclaim Studios London	Acclaim Entertainment, Inc.	1999-02-12	4	FPS
+NARP	Acclaim Studios London	Acclaim Entertainment, Inc.	2000-06-30	4	FPS
+NASE	High Voltage Software, Inc.	Acclaim Entertainment, Inc.	2000	4	Baseball
+NAYE	H2O Interactive	THQ Inc.	2001-03-14	1	RPG
+NAYP	H2O Interactive	THQ Inc.	2001-08-03	1	RPG
+NB2E	Konami Osaka	Konami Co., Ltd.	1999	4	Basketball
+NB2J	Konami Osaka	Konami Co., Ltd.	1999-06-03	4	Basketball
+NB2P	Konami Osaka	Konami Co., Ltd.	1999	4	Basketball
+NB3E	Taito Corporation	Acclaim Entertainment, Inc.	1999-04-30	4	Puzzle game
+NB3J	Taito Corporation	Acclaim Entertainment, Inc.	1999-03-05	4	Puzzle game
+NB3P	Taito Corporation	Acclaim Entertainment, Inc.	1998-11-01	4	Puzzle game
+NB4E	Mass Media Games, Inc.	THQ Inc.	1999-01-12	2	Fishing
+NB5J	Capcom Co., Ltd.	Capcom Co., Ltd.	2000-01-29	1	Survival-Horror
+NB6J	Hudson Soft Company, Ltd.	Hudson Soft Company, Ltd.	1998-07-24	2	Party games
+NB7E	Rare Limited	Nintendo Co., Ltd.	2000-11-20	4	Platforms
+NB7J	Rare Limited	Nintendo Co., Ltd.	2000-11-27	4	Platforms
+NB7P	Rare Limited	Nintendo of Europe GmbH	2001-04-12	4	Platforms
+NB7U	Rare Limited	Nintendo Co., Ltd.	2001-04-12	4	Platforms
+NB8J	Electronic Arts Canada	Electronic Arts	1999-11-26	4	Car racing
+NB9E	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-04-12	4	Basketball
+NB9P	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-12-01	4	Basketball
+NBAE	Konami Osaka	Konami Co., Ltd.	1998	4	Basketball
+NBAJ	Konami Osaka	Konami Co., Ltd.	1998-01-29	4	Basketball
+NBAP	Konami Osaka	Konami Co., Ltd.	1998-04-01	4	Basketball
+NBCE	Rare Limited	Nintendo Co., Ltd.	1997-02-28	1	Action
+NBCJ	Rare Limited	Nintendo Co., Ltd.	1997-03-21	1	Action
+NBCP	Rare Limited	Nintendo of Europe GmbH	1997-09-01	1	Action
+NBDE	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1998-01-09	1	Platforms-Adventure
+NBDJ	Hudson Soft Company, Ltd.	Hudson Soft Company, Ltd.	1998-04-30	1	Platforms-Adventure
+NBDP	Hudson Soft Company, Ltd.	Nintendo of Europe GmbH	1998-10-01	1	Platforms-Adventure
+NBEE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999	4	Baseball
+NBEP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999	4	Baseball
+NBFE	Saffire, Inc	Midway Home Entertainment, Inc.	1998-05-31	2	3D Fighting
+NBFP	Saffire, Inc	Midway Home Entertainment, Inc.	1998-09-01	2	3D Fighting
+NBHE	DMA Design Limited	Midway Home Entertainment, Inc.	1998-10-20	1	Action-Adventure
+NBHP	DMA Design Limited	Gremlin Interactive Limited	1998-11-13	1	Action-Adventure
+NBIE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1999	4	American football
+NBJJ	Taito Corporation	Taito Corporation	1998-12-24	4	Party games
+NBKE	Rare Limited	Nintendo Co., Ltd.	1998-06-30	1	Platforms
+NBKJ	Rare Limited	Nintendo Co., Ltd.	1998	1	Platforms
+NBKP	Rare Limited	Nintendo of Europe GmbH	1998-07-17	1	Platforms
+NBLE	Argonaut Software Ltd.	Ubi Soft Entertainment Software	1998-09-30	2	Shoot 'em up
+NBLJ	Argonaut Software Ltd.	Ubi Soft Entertainment Software	1998-12-18	2	Shoot 'em up
+NBLP	Argonaut Software Ltd.	Ubi Soft Entertainment Software	1998-12-18	2	Shoot 'em up
+NBME	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1997-01-12	4	Strategy
+NBMJ	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1997-09-26	4	Strategy
+NBMP	Hudson Soft Company, Ltd.	Nintendo of Europe GmbH	1997-11-27	4	Strategy
+NBNJ	Treasure Co., Ltd.	Entertainment Software Publishing Inc.	1999-09-03	1	Shoot 'em up
+NBOE	Konami Chicago	Konami of America, Inc.	1999-04-14	1	Baseball
+NBPE	Player 1	Titus France SA	2000-11-16	1	Platforms
+NBPP	Player 1	Titus France SA	2000-10-13	1	Platforms
+NBQE	The 3DO Company	The 3DO Company	1999-12-10	4	Action
+NBQP	The 3DO Company	The 3DO Company	2000-04-01	4	Action
+NBRE	Player 1	Crave Entertainment	1998-11-24	4	Bowling
+NBRP	Player 1	Interplay Entertainment Corp.	1999-07-25	4	Bowling
+NBSE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998	4	Baseball
+NBSP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998	4	Baseball
+NBUE	Acclaim Studios London	Acclaim Entertainment, Inc.	1998-04-30	2	Puzzle game
+NBUP	Acclaim Studios London	Acclaim Entertainment, Inc.	1998	2	Puzzle game
+NBVE	Hudson Soft Company, Ltd.	Vatical Entertainment LLC	2000-05-28	1	Strategy
+NBVJ	Hudson Soft Company, Ltd.	Vatical Entertainment LLC	1999-12-03	1	Strategy
+NBWE	Athena Co., Ltd.	UFO Interactive Games, Inc.	2001-01-15	4	Bowling
+NBWJ	Athena Co., Ltd.	Athena Co., Ltd.	1999-03-26	4	Bowling
+NBXE	The 3DO Company	The 3DO Company	1998-12-31	4	Action
+NBYD	Travellers Tales Ltd.	Activision Publishing, Inc.	1999-04-30	1	Platforms
+NBYE	Travellers Tales Ltd.	Activision Publishing, Inc.	1999-01-01	1	Platforms
+NBYF	Travellers Tales Ltd.	Activision Publishing, Inc.	1999-04-30	1	Platforms
+NBYI	Travellers Tales Ltd.	Activision Publishing, Inc.	1999-04-30	1	Platforms
+NBYP	Travellers Tales Ltd.	Activision Publishing, Inc.	1999-04-30	1	Platforms
+NBZE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1998	2	American football
+NC2E	Interplay Entertainment Corp.	Interplay Entertainment Corp.	1998-05-15	1	2D Fighting
+NCBE	Realtime Associates, Inc.	Kemco	1999-04-30	4	Mind games
+NCBP	Realtime Associates, Inc.	Kemco	1999-06-18	4	Mind games
+NCCD	Looking Glass Studios, Inc.	Nintendo of Europe GmbH	1999-07-30	1	Strategy
+NCCE	Looking Glass Studios, Inc.	Nintendo Co., Ltd.	1999-05-31	1	Strategy
+NCCP	Looking Glass Studios, Inc.	Nintendo of Europe GmbH	1999-07-30	1	Strategy
+NCDE	Software Creations Ltd.	Titus France SA	2000	2	Arcade racing
+NCDX	Software Creations Ltd.	SCi Games Ltd.	1999	2	Arcade racing
+NCDY	Software Creations Ltd.	SCi Games Ltd.	1999	2	Arcade racing
+NCED	Pacific Coast Power & Light	THQ Inc.	2000-03-03	1	Action
+NCEE	Pacific Coast Power & Light	THQ Inc.	1999-02-12	1	Action
+NCEP	Pacific Coast Power & Light	THQ Inc.	2000-03-03	1	Action
+NCFE	Interplay Entertainment Corp.	Interplay Entertainment Corp.	1997-10-21	2	2D Fighting
+NCFP	Interplay Entertainment Corp.	Interplay Entertainment Corp.	1997-11-01	2	2D Fighting
+NCGJ	Locomotive Games	Takara	1999-12-24	1	
+NCHE	SETA Corporation	Midway Home Entertainment, Inc.	1998-06-17	1	Action
+NCHJ	SETA Corporation	Midway Home Entertainment, Inc.	1997-11-28	1	Action
+NCHP	SETA Corporation	Midway Home Entertainment, Inc.	1998-09-15	1	Action
+NCKE	Left Field Productions	Nintendo of America Inc.	1999-08-11	4	Basketball
+NCLE	Atari Games Corporation	Midway Home Entertainment, Inc.	1999-02-28	2	Car racing
+NCOE	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	2000-07-14	4	Motorbike
+NCOP	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	2000-09-01	4	Motorbike
+NCRE	Locomotive Co. Ltd.	THQ Inc.	1999-10-02	4	Arcade racing
+NCRJ	Locomotive Co. Ltd.	THQ Inc.	1998-07-17	4	Arcade racing
+NCRP	Locomotive Co. Ltd.	THQ Inc.	1999-02-19	4	Arcade racing
+NCSE	Vivid Image	Ubi Soft Entertainment Software	1998-11-30	4	Arcade racing
+NCSP	Vivid Image	Ubi Soft Entertainment Software	1999-01-01	4	Arcade racing
+NCTE	Japan System Supply	Sunsoft	1997-11-30	4	Platforms
+NCTJ	Japan System Supply	Japan System Supply	1997-12-12	4	Platforms
+NCTP	Japan System Supply	Sunsoft	1997-12-06	4	Platforms
+NCUE	Williams Entertainment, Inc.	Playtronic Industrial Ltda.	1996-03-12	2	Car racing
+NCUP	Williams Entertainment, Inc.	Nintendo Co., Ltd.	1997-03-01	2	Car racing
+NCWE	Midway Games, Inc.	Nintendo Co., Ltd.	1998-09-26	4	Car racing
+NCWP	Midway Games, Inc.	Nintendo of Europe GmbH	1998-06-25	4	Car racing
+NCXJ	Noise, Inc.	Nintendo Co., Ltd.	1999-12-08	2	Action-RPG
+NCYE	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-10-31	4	Party games
+NCYP	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-12-01	4	Party games
+NCZJ	Noise, Inc.	Nintendo Co., Ltd.	2000-11-10	4	Action-RPG
+ND2J	Epoch	Epoch	1998-12-11	1	
+ND3E	Konami Kobe	Konami Co., Ltd.	1999-01-26	1	Action-Adventure
+ND3J	Konami Kobe	Konami Co., Ltd.	1999-05-14	1	Action-Adventure
+ND3P	Konami Kobe	Konami Co., Ltd.	1999-03-11	1	Action-Adventure
+ND4E	Konami Kobe	Konami of America, Inc.	1999-11-30	1	Action-Adventure
+ND4J	Konami Kobe	Konami of America, Inc.	2000-03-03	1	Action-Adventure
+ND4P	Konami Kobe	Konami Co., Ltd.	1999-12-25	1	Action-Adventure
+ND6J	Taito Corporation	Taito Corporation	1999-07-30	1	Railway simulation
+NDAJ	ParityBit	Media Factory, Inc.	2001-08-10	4	Horse racing
+NDCJ	Culture Brain Inc.	Culture Brain Inc.	1999-01-29	2	3D Fighting
+NDEE	Looking Glass Studios, Inc.	THQ Inc.	1999-02-10	4	Car racing
+NDEP	Looking Glass Studios, Inc.	THQ Inc.	1999-10-12	4	Car racing
+NDFJ	Konami	Konami	2000-12-30	1	
+NDGE	TNS Co., Ltd.	Kemco	1999-05-31	1	Adventure
+NDGJ	TNS Co., Ltd.	Kemco	1999-08-13	1	Adventure
+NDGP	TNS Co., Ltd.	Kemco	1999-07-30	1	Adventure
+NDHE	Produce Co., Ltd.	Electro Brain Corp.	1998-10-31	2	3D Fighting
+NDHJ	Produce Co., Ltd.	Hudson Soft Company, Ltd.	1997-12-05	2	3D Fighting
+NDHP	Produce Co., Ltd.	GAGA Communications Inc.	1998-04-12	2	3D Fighting
+NDKE	Kronos Digital Entertainment	Vic Tokai Corporation	1997-10-07	2	3D Fighting
+NDKP	Kronos Digital Entertainment	Vic Tokai Corporation	1997-07-30	2	3D Fighting
+NDME	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1997-04-04	1	FPS
+NDMJ	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1997-08-01	1	FPS
+NDMP	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1997-12-02	1	FPS
+NDNE	Eurocom Entertainment Software	GT Interactive Software Corp.	1997-10-31	4	FPS
+NDNF	Eurocom Entertainment Software	GT Interactive Software Corp.	1997-11-14	4	FPS
+NDNP	Eurocom Entertainment Software	GT Interactive Software Corp.	1997-11-14	4	FPS
+NDOE	Rare Limited	Nintendo Co., Ltd.	1999-11-24	4	Platforms-Adventure
+NDOJ	Rare Limited	Nintendo Co., Ltd.	1999-12-10	4	Platforms-Adventure
+NDOP	Rare Limited	Nintendo of Europe GmbH	1999-12-06	4	Platforms-Adventure
+NDQE	Disney Interactive Studios, Inc.	Ubi Soft Entertainment Software	2000-12-20	1	Platforms
+NDQP	Disney Interactive Studios, Inc.	Ubi Soft Entertainment Software	2000-12-08	1	Platforms
+NDRJ	Epoch Co., Ltd.	Epoch Co., Ltd.	1997-03-21	1	Platforms-Adventure
+NDSJ	A-Max	Imagineer Co., Ltd.	1997-09-05	4	Football
+NDTB	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-03-05	4	FPS
+NDTD	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-03-05	4	FPS
+NDTE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-12-12	4	FPS
+NDTP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-03-05	4	FPS
+NDUE	Paradigm Entertainment Inc.	Atari Games Corporation	2000-12-16	1	Action-Platforms
+NDUP	Paradigm Entertainment Inc.	Atari Games Corporation	1998-10-27	1	Action-Platforms
+NDWE	Ion Storm, L.P.	Kemco	2000-11-21	4	FPS
+NDWJ	Ion Storm, L.P.	Kemco	2000-03-31	4	FPS
+NDWP	Ion Storm, L.P.	Kemco	2000-05-05	4	FPS
+NDYE	Rare Limited	Nintendo Co., Ltd.	1997-11-24	4	Arcade racing
+NDYJ	Rare Limited	Nintendo Co., Ltd.	1997-11-21	4	Arcade racing
+NDYP	Rare Limited	Rareware Limited	1997-11-21	4	Arcade racing
+NDZE	Eurocom Entertainment Software	GT Interactive Software Corp.	1999-01-08	4	FPS
+NDZF	Eurocom Entertainment Software	GT Interactive Software Corp.	1999-09-30	4	FPS
+NDZP	Eurocom Entertainment Software	GT Interactive Software Corp.	1999-09-30	4	FPS
+NEAE	Infogrames, Inc.	Infogrames, Inc.	2000-06-15	4	Golf
+NEAP	Infogrames, Inc.	Infogrames, Inc.	2000-05-01	4	Golf
+NEGE	Probe Entertainment Ltd.	Acclaim Entertainment, Inc.	1997-10-25	4	Futuristic racing
+NEGJ	Probe Entertainment Ltd.	Acclaim Entertainment, Inc.	1998-05-29	4	Futuristic racing
+NEGP	Probe Entertainment Ltd.	Acclaim Entertainment, Inc.	1997-12-09	4	Futuristic racing
+NELE	Realtime Associates, Inc.	NewKidCo, Inc.	1999	1	Education
+NENE	Realtime Associates, Inc.	NewKidCo, Inc.	1999	1	Education
+NEPE	LucasArts	LucasArts	1999-05-18	2	Futuristic racing
+NEPJ	LucasArts	LucasArts	1999-07-21	2	Futuristic racing
+NEPP	LucasArts	LucasArts	1999-05-17	2	Futuristic racing
+NERE	Paradigm Entertainment Inc.	Video System Co., Ltd.	1997-01-11	2	Flying simulation
+NETD	Imagineer Co., Ltd.	THQ Inc.	1998-09-30	1	RPG
+NETE	Imagineer Co., Ltd.	THQ Inc.	1998-11-06	1	RPG
+NETF	Imagineer Co., Ltd.	THQ Inc.	1998-09-30	1	RPG
+NETJ	Imagineer Co., Ltd.	THQ Inc.	1998-05-31	1	RPG
+NETP	Imagineer Co., Ltd.	THQ Inc.	1998-09-30	1	RPG
+NEVJ	Bandai Co., Ltd.	Bandai Co., Ltd.	1999-06-25	1	3D Fighting
+NF2P	Paradigm Entertainment Inc.	Video System Co., Ltd.	2000-09-30	2	Formula 1
+NF9E	Z-Axis, Ltd.	Fox Interactive, Inc.	1998-10-31	2	Basketball
+NFBE	Midway Games, Inc.	Midway Home Entertainment, Inc.	2000	4	American football
+NFDE	Culture Brain Inc.	Culture Brain Inc.	1998-07-31	2	3D Fighting
+NFDJ	Culture Brain Inc.	Culture Brain Inc.	1997-12-18	2	3D Fighting
+NFDP	Culture Brain Inc.	Culture Brain Inc.	1999-07-25	2	3D Fighting
+NFFE	Core Design Ltd.	Crave Entertainment	1999-04-30	2	Beat 'em all
+NFFP	Core Design Ltd.	Crave Entertainment	1999-12-01	2	Beat 'em all
+NFGE	Genki Co., Ltd.	SouthPeak Interactive LLC	2000-07-14	4	3D Fighting
+NFGJ	Genki Co., Ltd.	SouthPeak Interactive LLC	1999-08-27	4	3D Fighting
+NFHE	Gear Head Entertainment	Take-Two Interactive Software, Inc.	1999-07-30	1	Fishing
+NFHP	Gear Head Entertainment	Take-Two Interactive Software, Inc.	1999-10-22	1	Fishing
+NFLE	Electronic Arts Tiburon	Electronic Arts	2000-05-09	4	American football
+NFOD	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-05-22	4	FPS
+NFOE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-05-26	4	FPS
+NFOP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-05-22	4	FPS
+NFPE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-06-30	4	Shoot 'em up
+NFPJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-04-27	4	Shoot 'em up
+NFPP	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-10-20	4	Shoot 'em up
+NFQE	Shaba Games LLC	Crave Entertainment	2001-11-27	2	Scooter
+NFRE	Ubi Soft Entertainment Software	Video System Co., Ltd.		2	Formula 1
+NFRP	Ubi Soft Entertainment Software	Video System Co., Ltd.	2000-12-08	2	Formula 1
+NFSJ	Namco Limited	Namco Limited	1997-11-28	1	Baseball
+NFUE	Rare Limited	THQ Inc.	2001-05-03	4	Platforms-Adventure
+NFUP	Rare Limited	THQ Inc.	2001-04-06	4	Platforms-Adventure
+NFWD	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-09-14	2	Formula 1
+NFWE	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-07-27	2	Formula 1
+NFWF	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-09-14	2	Formula 1
+NFWJ	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-12-11	2	Formula 1
+NFWP	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-09-14	2	Formula 1
+NFXE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-06-30	4	Shoot 'em up
+NFXJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-04-27	4	Shoot 'em up
+NFXP	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-10-20	4	Shoot 'em up
+NFXU	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-10-20	4	Shoot 'em up
+NFZJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-07-14	4	Futuristic racing
+NFZP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1998-12-06	4	Futuristic racing
+NG2E	Probe Entertainment Ltd.	Capcom Co., Ltd.	1998-07-10	4	Futuristic racing
+NG2J	Probe Entertainment Ltd.	Acclaim Entertainment, Inc.	1999-09-10	4	Futuristic racing
+NG2P	Probe Entertainment Ltd.	Acclaim Entertainment, Inc.	1998-12-04	4	Futuristic racing
+NG5E	Konami Osaka	Konami Co., Ltd.	1998-04-16	1	Platforms-Adventure
+NG5J	Konami Osaka	Konami Co., Ltd.	1997-08-07	1	Platforms-Adventure
+NG5P	Konami Osaka	Konami Co., Ltd.	1998-05-01	1	Platforms-Adventure
+NG6J	Konami Osaka	Konami of America, Inc.	1998-12-23	2	Platforms-Adventure
+NGAE	Konami Osaka	Konami of America, Inc.	1998-07-10	2	3D Fighting
+NGAJ	Konami Osaka	Konami of America, Inc.	1998-03-26	2	3D Fighting
+NGAP	Konami Osaka	Konami of America, Inc.	1998-09-01	2	3D Fighting
+NGBE	Snowblind Studios, Inc.	Kemco	2000-03-27	2	Motorbike
+NGBJ	Snowblind Studios, Inc.	Kemco	2000-03-07	2	Motorbike
+NGBP	Snowblind Studios, Inc.	Kemco	2000	2	Motorbike
+NGCE	Media Design & Art, Ltd.	Ocean Software Ltd.	1998-09-09	2	Car racing
+NGCJ	Media Design & Art, Ltd.	Ocean Software Ltd.	1998-10-30	2	Car racing
+NGCP	Media Design & Art, Ltd.	Ocean Software Ltd.	1998-04-14	2	Car racing
+NGDJ	Atari Games Corporation	Epoch Co., Ltd.	2000-04-07	4	Action
+NGEE	Rare Limited	Nintendo Co., Ltd.	1997-06-25	4	FPS
+NGEJ	Rare Limited	Nintendo Co., Ltd.	1997-08-23	4	FPS
+NGEP	Rare Limited	Nintendo of Europe GmbH	1997-11-07	4	FPS
+NGLJ	Hudson Soft	Hudson Soft	1998-12-04	4	
+NGME	Konami Osaka	Konami of America, Inc.	1999-09-22	2	Platforms-Adventure
+NGMJ	Konami Osaka	Konami of America, Inc.	1998-12-23	2	Platforms-Adventure
+NGMP	Konami Osaka	Konami of America, Inc.	1999-06-18	2	Platforms-Adventure
+NGNE	Westwood Pacific	Electronic Arts	1998-08-12	1	Casino/Gambling
+NGPJ	Konami Kobe	Konami Co., Ltd.	1999-12-25	4	Party games
+NGRE	Boss Game Studios Inc.	Kemco	1997-09-30	2	Car racing
+NGRJ	Boss Game Studios Inc.	Kemco	1997-12-05	2	Car racing
+NGRP	Boss Game Studios Inc.	Kemco	1997-11-01	2	Car racing
+NGRX	Boss Game Studios Inc.	Kemco	1997-11-01	2	Car racing
+NGSJ	Konami Kobe	Konami Co., Ltd.	1999-04-28	1	Horse racing
+NGTJ	Imagineer	Imagineer	1998-10-30	2	
+NGUJ	Treasure	Nintendo	2000-11-21	2	
+NGVE	Interactive Studios Ltd.	Hasbro Interactive, Inc.	1998-10-31	1	Platforms
+NGVP	Interactive Studios Ltd.	Hasbro Interactive, Inc.	1998-11-24	1	Platforms
+NGXE	Atari Games Corporation	Midway Home Entertainment, Inc.	1999-08-31	4	Action
+NGXJ	Atari Games Corporation	Epoch Co., Ltd.	2000-04-07	4	Action
+NGXP	Atari Games Corporation	Midway Home Entertainment, Inc.	1999-12-01	4	Action
+NH5E	Konami Osaka	Konami of America, Inc.	1998	4	Miscellaneous sports
+NH5J	Konami Osaka	Konami of America, Inc.	1997-12-18	4	Miscellaneous sports
+NH5P	Konami Osaka	Konami Co., Ltd.	1998-02-01	4	Miscellaneous sports
+NH9E	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-11-27	4	Ice hockey
+NH9P	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-12-01	4	Ice hockey
+NHAJ	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	2001-12-20	4	Strategy
+NHBJ	Culture Brain Inc.	Culture Brain Inc.	2000-04-21	1	Party games
+NHCE	Player 1	Titus France SA	2000-11-16	1	Action
+NHCP	Player 1	Titus France SA	2000-10-13	1	Action
+NHFJ	Altron	Altron	1999	1	Card games
+NHGE	Human Entertainment, Inc.	Ubi Soft Entertainment Software	1997-10-15	1	Formula 1
+NHGJ	Human Entertainment, Inc.	Ubi Soft Entertainment Software	1997-03-28	1	Formula 1
+NHGP	Human Entertainment, Inc.	Ubi Soft Entertainment Software	1997-10-15	1	Formula 1
+NHKJ	Culture Brain Inc.	Culture Brain Inc.	1997-12-18	2	3D Fighting
+NHLE	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-02-26	4	Ice hockey
+NHLP	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-02-26	4	Ice hockey
+NHME	Silicon Dreams	THQ / SouthPeak Interactive	2000	4	
+NHNE	Treyarch Invention, LLC	Midway Home Entertainment, Inc.	1998-02-23	4	Ice hockey
+NHNJ	Treyarch Invention, LLC	Konami Co., Ltd.	1998-06-16	4	Ice hockey
+NHNP	Treyarch Invention, LLC	Midway Home Entertainment, Inc.	1998-04-01	4	Ice hockey
+NHOE	Konami Osaka	Konami Co., Ltd.	1999-05-04	1	Ice hockey
+NHOJ	Konami Osaka	Konami Co., Ltd.		1	Ice hockey
+NHOP	Konami Osaka	Konami Co., Ltd.	1999-09-01	1	Ice hockey
+NHPJ	Shouei System	Amtex	1997-11-28	1	Pachinko
+NHSJ	Culture Brain Inc.	Culture Brain Inc.	2001-04-06	1	Animal simulation
+NHTE	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	2000	2	Arcade racing
+NHTF	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	2000-05-14	2	Arcade racing
+NHTP	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	2000-05-14	2	Arcade racing
+NHVE	Konami Osaka	Konami of America, Inc.	1999-08-31	2	RPG
+NHVJ	Konami Osaka	Konami Co., Ltd.	1999-08-05	2	RPG
+NHVP	Konami Osaka	Konami Corporation of Europe B.V.	1999-09-24	2	RPG
+NHWE	Stormfront Studios	Electronic Arts	1999-09-22	2	Arcade racing
+NHWP	Stormfront Studios	Electronic Arts	1999-05-11	2	Arcade racing
+NHXD	Beam Software Pty., Ltd.	id Software, Inc.	1997-12-01	4	FPS
+NHXE	Beam Software Pty., Ltd.	id Software, Inc.	1997-05-31	4	FPS
+NHXF	Beam Software Pty., Ltd.	id Software, Inc.	1997-12-01	4	FPS
+NHXJ	Beam Software Pty., Ltd.	GameBank Corp.	1997-12-18	4	FPS
+NHXP	Beam Software Pty., Ltd.	id Software, Inc.	1997-12-01	4	FPS
+NHYJ	Konami Osaka	Konami Co., Ltd.	1999-08-05	2	RPG
+NIBJ	HAL Laboratory	Nintendo	2000-03-31	1	
+NICE	Paradigm Entertainment Inc.	Infogrames, Inc.	2000-09-06	2	Car racing
+NIJE	LucasArts	LucasArts	2000-12-15	1	Action-Adventure
+NIMJ	SETA Corporation	SETA Corporation	2000-04-21	1	Mahjong
+NIRJ	Yuke's Co. Ltd.	Hudson Soft Company, Ltd.	1997-12-19	2	Mind games
+NISE	Konami Osaka	Konami Co., Ltd.	2000-08-03	4	Football
+NISJ	Konami Osaka	Konami Co., Ltd.	1999-07-29	4	Football
+NISP	Konami Osaka	Konami Co., Ltd.	2000-10-06	4	Football
+NISX	Konami Osaka	Konami Co., Ltd.	2000-10-06	4	Football
+NISY	Konami Osaka	Konami Co., Ltd.	2000-10-06	4	Football
+NIVE	Z-Axis, Ltd.	Activision Publishing, Inc.	1999	2	Shoot 'em up
+NJ2J	Givro	Enix	1996-11-22	1	
+NJ3J	Konami Computer Entertainment Osaka	Konami	1996-12-20	4	
+NJ5J	Diamond Head	Konami Co., Ltd.	1998-03-26	1	Baseball
+NJAE	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1999	4	Basketball
+NJAP	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	2000	4	Basketball
+NJEJ	Hudson Soft Company, Ltd.	Hudson Soft Company, Ltd.	1997-10-24	4	Football
+NJFE	Rare Limited	Rareware Limited	1999-11-10	4	Action-Adventure
+NJFJ	Rare Limited	Rareware Limited	1999-12-01	4	Action-Adventure
+NJFP	Rare Limited	Rareware Limited	1999-11-02	4	Action-Adventure
+NJGJ	TAKARA Co., Ltd.	TAKARA Co., Ltd.	1999-03-19	4	Party games
+NJLJ	Electronic Arts Victor	Electronic Arts Victor	1997-03-28	4	Football
+NJME	VIS Entertainment Limited	Rockstar Games, Inc.	1999-10-28	1	Platforms
+NJMP	VIS Entertainment Limited	Interplay Entertainment Corp.	1999-12-17	1	Platforms
+NJOE	GameTek (FL), Inc.	GameTek (FL), Inc.	1998	3	Party games
+NJPE	Konami Osaka	Konami Co., Ltd.	1997-08-22	4	Football
+NJPJ	Konami Osaka	Konami Co., Ltd.	1996-12-20	4	Football
+NJPP	Konami Osaka	Konami Co., Ltd.	1997-06-01	4	Football
+NJQE	Kemco	Ubi Soft Entertainment Software	2000-12-13	1	Beat 'em all
+NJQP	Kemco	Ubi Soft Entertainment Software	2001-01-19	1	Beat 'em all
+NK2E	Racdym	Atlus Co., Ltd.	1999-02-03	4	Snowboard
+NK2J	Racdym	Atlus Co., Ltd.	1999-02-19	4	Snowboard
+NK2P	Racdym	Atlus Co., Ltd.	1999-04-30	4	Snowboard
+NK4E	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-06-26	4	Platforms
+NK4J	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-03-24	4	Platforms
+NK4P	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-06-22	4	Platforms
+NKAD	Genki Co., Ltd.	Ocean Software Ltd.	1998-03-01	2	3D Fighting
+NKAE	Genki Co., Ltd.	Ocean Software Ltd.	1998-01-27	2	3D Fighting
+NKAF	Genki Co., Ltd.	Ocean Software Ltd.	1998-03-01	2	3D Fighting
+NKAJ	Genki Co., Ltd.	Ocean Software Ltd.	1998-12-11	2	3D Fighting
+NKAP	Genki Co., Ltd.	Ocean Software Ltd.	1998-03-01	2	3D Fighting
+NKEE	Kemco	Kemco	1998-10-11	4	Shoot 'em up
+NKEJ	Kemco	Kemco	1998-11-27	4	Shoot 'em up
+NKEP	Kemco	Kemco	1998	4	Shoot 'em up
+NKGE	Angel Studios	Nintendo of America Inc.	1998-04-25	2	Baseball
+NKGP	Angel Studios	Nintendo of America Inc.	1998	2	Baseball
+NKIE	Rare Limited	Playtronic Industrial Ltda.	1996-11-25	2	2D Fighting
+NKIP	Rare Limited	Nintendo of Europe GmbH	1997-05-09	2	2D Fighting
+NKJE	Angel Studios	Nintendo of America Inc.	1999-11-03	2	Baseball
+NKKE	Black Ops Entertainment, LLC	Electronic Arts	1999	2	Boxing
+NKKP	Black Ops Entertainment, LLC	Electronic Arts	1999-10-10	2	Boxing
+NKMJ	Athena Co., Ltd.	Athena Co., Ltd.	1997-11-21	1	Mahjong
+NKRJ	Konami Kobe	Konami Co., Ltd.	1998-07-23	2	2D Fighting
+NKRP	Konami Kobe	Konami Co., Ltd.	1998-12-04	2	2D Fighting
+NKTE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-10-02	4	Arcade racing
+NKTJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1996-12-14	4	Arcade racing
+NKTP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1997-06-24	4	Arcade racing
+NL2E	Saffire, Inc	Kemco	1999-03-12	4	Car racing
+NL2J	Saffire, Inc	Kemco	2000-02-04	4	Car racing
+NL2P	Saffire, Inc	Kemco	2000	4	Car racing
+NL2X	Saffire, Inc	Kemco	2000	4	Car racing
+NLBJ	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1998-12-14	4	Party games
+NLBP	Hudson Soft Company, Ltd.	Nintendo of Europe GmbH	1999-03-09	4	Party games
+NLCE	Titus France SA	Titus France SA	1997-11-30	4	Car racing
+NLCJ	Titus France SA	Titus France SA	1998-05-29	4	Car racing
+NLCP	Titus France SA	Titus France SA	1997-12-01	4	Car racing
+NLGE	High Voltage Software, Inc.	LEGO Media International, Inc.	1999-12-10	2	Arcade racing
+NLGP	High Voltage Software, Inc.	LEGO Media International, Inc.	1999-11-05	2	Arcade racing
+NLLJ	Yuke's Co. Ltd.	Hudson Soft Company, Ltd.	1999-03-28	2	3D Fighting
+NLRE	Big Bang Software, Inc.	GT Interactive Software Corp.	1999	1	Mind games
+NLRJ	Big Bang Software, Inc.	Banpresto	1999-07-30	1	Mind games
+NLRP	Big Bang Software, Inc.	Infogrames, Inc.	1999	1	Mind games
+NM3E	Edge of Reality, Ltd.	Rockstar Games, Inc.	1999-07-30	4	Arcade racing
+NM3P	Edge of Reality, Ltd.	Rockstar Games, Inc.	1999-10-29	4	Arcade racing
+NM4E	Midway Games, Inc.	Midway Home Entertainment, Inc.	1998-06-23	2	3D Fighting
+NM4P	Midway Games, Inc.	Midway Home Entertainment, Inc.	1998-09-15	2	3D Fighting
+NM6E	Capcom Co., Ltd.	Capcom Co., Ltd.	2000-11-22	1	Action-Adventure
+NM6J	Capcom Co., Ltd.	Capcom Co., Ltd.	2001-01-10	1	Action-Adventure
+NM8E	Camelot Software Planning	Nintendo Co., Ltd.	2000-08-28	4	Tennis
+NM8J	Camelot Software Planning	Nintendo Co., Ltd.	2000-07-21	4	Tennis
+NM8P	Camelot Software Planning	Nintendo of Europe GmbH	2000-11-03	4	Tennis
+NM9J	T&E Soft	T&E Soft	1997-12-26	1	
+NMAJ	Video System	Video System	1997-07-25	1	
+NMBE	Devil's Thumb Entertainment	GT Interactive Software Corp.	1998-06-16	2	Baseball
+NMDE	Electronic Arts Tiburon	Electronic Arts	1999-08-31	4	American football
+NMEE	Atari Games Corporation	Midway Home Entertainment, Inc.	1997-09-30	2	3D Fighting
+NMEP	Atari Games Corporation	Midway Home Entertainment, Inc.	1997-12-01	2	3D Fighting
+NMFE	Nintendo Co., Ltd.	Nintendo of America Inc.	1999-06-30	4	Golf
+NMFJ	Nintendo Co., Ltd.	Nintendo of America Inc.	1999-06-11	4	Golf
+NMFP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1999-09-14	4	Golf
+NMGD	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software		2	Formula 1
+NMGE	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-09-01	2	Formula 1
+NMGP	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-06-01	2	Formula 1
+NMHJ	Imagineer Co., Ltd.	Imagineer Co., Ltd.	1997-08-01	1	Mahjong
+NMID	Infogrames, Inc.	Ocean Software Ltd.	1998-09-11	1	Infiltration
+NMIE	Infogrames, Inc.	Infogrames, Inc.	1998-07-18	1	Infiltration
+NMIF	Infogrames, Inc.	Ocean Software Ltd.	1998-09-11	1	Infiltration
+NMII	Infogrames, Inc.	Ocean Software Ltd.	1998-09-11	1	Infiltration
+NMIP	Infogrames, Inc.	Ocean Software Ltd.	1998-09-11	1	Infiltration
+NMIS	Infogrames, Inc.	Ocean Software Ltd.	1998-09-11	1	Infiltration
+NMJJ	Koei Co., Ltd.	Koei Co., Ltd.	1997-04-04	1	Mahjong
+NMKE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1996-10-31	2	2D Fighting
+NMKP	Midway Games, Inc.	GT Interactive Software Corp.	1997-03-14	2	2D Fighting
+NMLE	Rare Limited	Nintendo Co., Ltd.	2000-11-13	4	Arcade racing
+NMLJ	Rare Limited	Nintendo Co., Ltd.	2001-01-21	4	Arcade racing
+NMLP	Rare Limited	Nintendo of Europe GmbH	2000-12-01	4	Arcade racing
+NMMJ	Konami Osaka	Konami Co., Ltd.	1996-12-20	1	Mahjong
+NMOE	Minds Eye Productions	Hasbro Interactive, Inc.	1999-12-17	4	Party games
+NMPJ	DATT Japan Inc.	Tokyo Electron Device, Ltd.	1998-12-04	1	Artistic
+NMQE	Intelligent Systems Co., Ltd.	Nintendo Co., Ltd.	2001-05-02	1	RPG
+NMQJ	Intelligent Systems Co., Ltd.	Nintendo Co., Ltd.	2000-08-11	1	RPG
+NMQP	Intelligent Systems Co., Ltd.	Nintendo of Europe GmbH	2001-10-05	1	RPG
+NMRE	Genki Co., Ltd.	Ocean Software Ltd.	1997-08-31	2	Car racing
+NMRJ	Genki Co., Ltd.	Imagineer Co., Ltd.	1997-07-17	2	Car racing
+NMRP	Genki Co., Ltd.	Ocean Software Ltd.	1997-10-01	2	Car racing
+NMSJ	SETA Corporation	SETA Corporation	1998-04-03	1	Shogi
+NMTD	Capcom Co., Ltd.	Activision Publishing, Inc.	1999-09-01	2	Puzzle game
+NMTE	Capcom Co., Ltd.	Capcom Co., Ltd.	1999-01-14	2	Puzzle game
+NMTF	Capcom Co., Ltd.	Activision Publishing, Inc.		2	Puzzle game
+NMTJ	Capcom Co., Ltd.	Capcom Co., Ltd.	1998-11-20	2	Puzzle game
+NMTP	Capcom Co., Ltd.	Activision Publishing, Inc.	1999-09-01	2	Puzzle game
+NMUE	Natsume Co., Ltd.	SouthPeak Interactive LLC	2000-10-10	2	Miscellaneous sports
+NMVE	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	2001-07-05	4	Party games
+NMVJ	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	2000-12-07	4	Party games
+NMVP	Hudson Soft Company, Ltd.	Nintendo of Europe GmbH	2001-11-16	4	Party games
+NMWE	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	2000-01-24	4	Party games
+NMWJ	Hudson Soft Company, Ltd.	Nintendo Co., Ltd.	1999-12-17	4	Party games
+NMWP	Hudson Soft Company, Ltd.	Nintendo of Europe GmbH	2000-11-06	4	Party games
+NMXE	Left Field Productions	Nintendo Co., Ltd.	2000-04-30	4	Motorbike
+NMXJ	Left Field Productions	Nintendo Co., Ltd.	2000-06-23	4	Motorbike
+NMXP	Left Field Productions	Nintendo of Europe GmbH	2001-06-08	4	Motorbike
+NMYE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997-08-12	1	Beat 'em all
+NMYP	Midway Games, Inc.	Midway Home Entertainment, Inc.	1998-02-12	1	Beat 'em all
+NMZJ	Pandora Box Creative Office	Imagineer Co., Ltd.	1999-06-11	1	RPG
+NN2E	Stormfront Studios	Electronic Arts	1999-09-15	2	Car racing
+NN6E	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2001-08-04	4	Puzzle game
+NN9E	Electronic Arts Canada	Electronic Arts	1998-01-09	4	Ice hockey
+NN9P	Electronic Arts Canada	Electronic Arts	1998-11-30	4	Ice hockey
+NNAE	Factor 5 GmbH	LucasArts	2000-12-18	1	Shoot 'em up
+NNAP	Factor 5 GmbH	LucasArts	2001-03-30	1	Shoot 'em up
+NNBE	Left Field Productions	Nintendo Co., Ltd.	1998-04-27	4	Basketball
+NNBP	Left Field Productions	Nintendo of Europe GmbH	1998-06-10	4	Basketball
+NNCE	Kalisto Entertainment SA	Activision Publishing, Inc.	1998-11-30	1	Action
+NNLE	NuFX, Inc.	Electronic Arts	1999-10-31	4	Basketball
+NNLJ	NuFX, Inc.	Electronic Arts	2000-02-24	4	Basketball
+NNLP	NuFX, Inc.	Electronic Arts	1999	4	Basketball
+NNME	Mass Media Games, Inc.	Namco Limited	1999-11-29	1	Compilation
+NNRJ	Culture Brain Inc.	Culture Brain Inc.	1999-11-05	1	Mahjong
+NNSE	Electronic Arts Canada	Electronic Arts	1999-03-24	4	Car racing
+NNSP	Electronic Arts Canada	Electronic Arts	1999-09-04	4	Car racing
+NNSX	Electronic Arts Canada	Electronic Arts	1999-09-04	4	Car racing
+NO2J	Bottom Up Interactive	Bottom Up Interactive	1999-03-19	2	Sumo
+NO7E	Eurocom Entertainment Software	Electronic Arts	2000-01-11	4	FPS
+NO7P	Eurocom Entertainment Software	Electronic Arts	2000-12-08	4	FPS
+NOBE	Quest Corporation	Atlus Co., Ltd.	2000-07-10	1	Tactic-RPG
+NOBJ	Quest Corporation	Atlus Co., Ltd.	1999-07-14	1	Tactic-RPG
+NOFE	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1998-06-30	2	Car racing
+NOFP	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1998-09-15	2	Car racing
+NOHE	TAKARA Co., Ltd.	BAM! Entertainment, Inc.	2000-12-07	2	3D Fighting
+NOHJ	TAKARA Co., Ltd.	BAM! Entertainment, Inc.	1999-10-01	2	3D Fighting
+NOMJ	Bottom Up Interactive	Bottom Up Interactive	1999-04-09	1	RPG
+NOSJ	Bottom Up Interactive	Bottom Up Interactive	1997-11-28	4	Sumo
+NOWE	Point of View, Inc.	THQ Inc.	1999-12-23	1	Bowling
+NP2J	Genki Co., Ltd.	Imagineer Co., Ltd.	1999-03-19	1	Baseball
+NP3D	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-10-19	4	3D Fighting
+NP3E	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2001-03-28	4	3D Fighting
+NP3F	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-10-19	4	3D Fighting
+NP3I	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-10-19	4	3D Fighting
+NP3J	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-12-14	4	3D Fighting
+NP3P	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-10-19	4	3D Fighting
+NP3S	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-10-19	4	3D Fighting
+NP4J	Diamond Head	Konami Co., Ltd.	1997-03-14	1	Baseball
+NP6J	Diamond Head	Konami Co., Ltd.	1999-03-25	1	Baseball
+NP9E	Namco Hometek Inc.	Namco Limited	2000-12-11	4	Arcade
+NPAJ	Diamond Head	Konami Co., Ltd.	2000-04-29	1	Baseball
+NPBJ	Distinctive Developments	Taito	1999-03-05	4	
+NPCJ	SETA Corporation	SETA Corporation	1998	1	Pachinko
+NPDE	Rare Limited	Rareware Limited	2000-05-22	4	FPS
+NPDJ	Rare Limited	Nintendo Co., Ltd.	2000	4	FPS
+NPDP	Rare Limited	Rareware Limited	2000-06-30	4	FPS
+NPEJ	Diamond Head	Konami Co., Ltd.	2001-03-29	1	Baseball
+NPFD	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1999-03-21	1	Adventure
+NPFE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1999-06-30	1	Adventure
+NPFF	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1999-03-21	1	Adventure
+NPFI	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1999-03-21	1	Adventure
+NPFJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1999-09-15	1	Adventure
+NPFP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1999-03-21	1	Adventure
+NPFS	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1999-03-21	1	Adventure
+NPFU	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1999-03-21	1	Adventure
+NPGE	Ambrella	Nintendo of America Inc.	2000-06-11	1	Party games
+NPGJ	Ambrella	Nintendo of America Inc.	1998-12-12	1	Party games
+NPKJ	Genki Co., Ltd.	Imagineer Co., Ltd.	1996-12-20	1	Baseball
+NPLJ	Hudson Soft Company, Ltd.	Hudson Soft Company, Ltd.	1997-08-08	1	Baseball
+NPMP	Gremlin Interactive Limited	Gremlin Interactive Limited	1999-09-30	1	Management
+NPND	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-03-16	2	Puzzle game
+NPNE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-09-25	2	Puzzle game
+NPNF	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-03-16	2	Puzzle game
+NPNP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2001-03-16	2	Puzzle game
+NPOD	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2000-04-07	4	3D Fighting
+NPOE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-02-29	4	3D Fighting
+NPOF	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2000-04-07	4	3D Fighting
+NPOI	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2000-04-07	4	3D Fighting
+NPOP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2000-04-07	4	3D Fighting
+NPOS	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2000-04-07	4	3D Fighting
+NPPJ	Nihon Telenet	Nihon Telenet	1999-01-29	1	
+NPQE	VIS Entertainment Limited	BAM! Entertainment, Inc.	2001-10-14	2	3D Fighting
+NPRE	Tantalus Interactive Pty. Ltd.	Acclaim Entertainment, Inc.	2000-01-18	4	Arcade racing
+NPRP	Tantalus Interactive Pty. Ltd.	Acclaim Entertainment, Inc.	2000-03-03	4	Arcade racing
+NPSJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-08-01	2	3D Fighting
+NPTJ	Compile	Compile	1999-12-03	1	Puzzle game
+NPUE	Mass Media Games, Inc.	THQ Inc.	2000-09-28	2	Action
+NPUP	Mass Media Games, Inc.	THQ Inc.	2000-12-08	2	Action
+NPWE	Paradigm Entertainment Inc.	Playtronic Industrial Ltda.	1996-09-29	1	Flying simulation
+NPWJ	Paradigm Entertainment Inc.	Nintendo Co., Ltd.	1997-03-01	1	Flying simulation
+NPWP	Paradigm Entertainment Inc.	Nintendo of Europe GmbH	1996-06-23	1	Flying simulation
+NPXE	Vicarious Visions, Inc.	Vatical Entertainment LLC	2000-12-27	4	Arcade racing
+NPYJ	Compile	Compile	1997-10-31	2	Puzzle game
+NPZJ	Konami Kobe	Konami Co., Ltd.	1998	1	Puzzle game
+NQ2E	id Software, Inc.	Activision Publishing, Inc.	1999-05-31	4	FPS
+NQ2P	id Software, Inc.	Activision Publishing, Inc.	1999-02-07	4	FPS
+NQ8E	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1997-10-24	4	American football
+NQ8P	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1997-12-01	4	American football
+NQ9E	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-10-11	4	American football
+NQ9P	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-12-01	4	American football
+NQBE	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-08-26	4	American football
+NQBP	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-09-24	4	American football
+NQCE	Acclaim Studios Austin	Acclaim Entertainment, Inc.	2000-08-23	4	American football
+NQKE	id Software, Inc.	Midway Home Entertainment, Inc.	1998-03-24	2	FPS
+NQKP	id Software, Inc.	GT Interactive Software Corp.	1998-05-24	2	FPS
+NR2E	Atari Games Corporation	Midway Home Entertainment, Inc.	1998-10-11	2	Car racing
+NR2P	Atari Games Corporation	Midway Home Entertainment, Inc.	1999-02-10	2	Car racing
+NR3E	Boss Game Studios Inc.	Midway Home Entertainment, Inc.	2000-01-10	2	Arcade racing
+NR6D	Saffire	Red Storm Entertainment	1999-12-01	2	
+NR6E	Saffire	Red Storm Entertainment	1999-11-17	2	
+NR6F	Saffire	Red Storm Entertainment	1999-12-01	2	
+NR6P	Saffire	Red Storm Entertainment	1999-12-01	2	
+NR7J	Red Company	Hudson Soft	1999-12-24	1	
+NRAJ	Genki	Imagineer	1999-08-06	4	
+NRCE	Snowblind Studios, Inc.	Kemco	1998-11-23	4	Car racing
+NRCJ	Snowblind Studios, Inc.	Kemco	1999-03-19	4	Car racing
+NRCP	Snowblind Studios, Inc.	Kemco	1998-11-25	4	Car racing
+NRDE	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1999-10-31	2	Boxing
+NRDP	Midway Home Entertainment, Inc.	Midway Home Entertainment, Inc.	1999	2	Boxing
+NREE	Capcom Co., Ltd.	Capcom Co., Ltd.	1999-10-31	1	Survival-Horror
+NREJ	Capcom Co., Ltd.	Capcom Co., Ltd.	2000-01-29	1	Survival-Horror
+NREP	Capcom Co., Ltd.	Capcom Co., Ltd.	2000-02-09	1	Survival-Horror
+NRGD	Realtime Associates, Inc.	THQ Inc.	1999-08-10	4	Party games
+NRGE	Realtime Associates, Inc.	THQ Inc.	1999-06-29	4	Party games
+NRGF	Realtime Associates, Inc.	THQ Inc.	1999-08-10	4	Party games
+NRGP	Realtime Associates, Inc.	THQ Inc.	1999-08-10	4	Party games
+NRHJ	Capcom Co., Ltd.	Capcom Co., Ltd.	2001-01-10	1	Action-Adventure
+NRIE	H2O Interactive	Nintendo Co., Ltd.	1999-07-31	4	Puzzle game
+NRIP	H2O Interactive	Nintendo of Europe GmbH	1999-10-15	4	Puzzle game
+NRKE	Avalanche Software	THQ	2000-12-11	4	
+NRKP	Avalanche Software	THQ	2001-03-30	4	
+NROE	Pacific Coast Power & Light	THQ Inc.	1999-09-22	4	Arcade racing
+NROP	Pacific Coast Power & Light	THQ Inc.	1999-12-17	4	Arcade racing
+NRPE	Game Refuge Inc.	Midway Home Entertainment, Inc.	1998-03-30	3	Action
+NRPP	Game Refuge Inc.	Midway Home Entertainment, Inc.	1998-06-01	3	Action
+NRRE	Titus France SA	Titus France SA	1999-12-18	4	Car racing
+NRRP	Titus France SA	Titus France SA	1999-12-17	4	Car racing
+NRSE	Factor 5 GmbH	Nintendo of America Inc.	1998-07-12	1	Shoot 'em up
+NRSJ	Factor 5 GmbH	Nintendo of America Inc.	1999-08-27	1	Shoot 'em up
+NRSP	Factor 5 GmbH	Nintendo of Europe GmbH	1999-01-10	1	Shoot 'em up
+NRTE	Pure Entertainment Games Plc	Mindscape, Inc.	2000-12-09	4	Party games
+NRTP	Pure Entertainment Games Plc	Mindscape, Inc.	2000-04-21	4	Party games
+NRUE	Atari Games Corporation	Midway Home Entertainment, Inc.	2000-07-09	4	Car racing
+NRUP	Atari Games Corporation	Midway Home Entertainment, Inc.	2000-11-17	4	Car racing
+NRVE	Acclaim Studios London	Acclaim Entertainment, Inc.	1999-07-31	4	Arcade racing
+NRVP	Acclaim Studios London	Acclaim Entertainment, Inc.	1999	4	Arcade racing
+NRWD	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-12-26	4	FPS
+NRWE	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-10-31	4	FPS
+NRWP	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-12-26	4	FPS
+NRWX	Acclaim Studios Austin	Acclaim Entertainment, Inc.	1999-12-26	4	FPS
+NRXE	Player 1	Crave Entertainment	1998	2	Action
+NRXP	Player 1	GT Interactive Software Corp.	1998-06-01	2	Action
+NRZE	Namco Limited	Nintendo Co., Ltd.	2000-02-14	4	Car racing
+NRZP	Namco Limited	Nintendo of Europe GmbH	2000-04-07	4	Car racing
+NS2J	Maxis Software Inc.	Imagineer Co., Ltd.	1998	1	Strategy
+NS3J	i4 Corporation	ASCII Entertainment	1998	1	Shogi
+NS4J	Banpresto	Banpresto	1999-10-29	1	
+NS6E	Hudson Soft Company, Ltd.	Electro Brain Corp.	1998-12-15	2	Shoot 'em up
+NS6J	Hudson Soft Company, Ltd.	Hudson Soft Company, Ltd.	1998-07-10	2	Shoot 'em up
+NSAJ	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-03-19	2	Flying simulation
+NSAP	Paradigm Entertainment Inc.	Video System Co., Ltd.	1998-03-15	2	Flying simulation
+NSBE	Boss Game Studios Inc.	Midway Home Entertainment, Inc.	1998-10-11	2	Snowboard
+NSBJ	Boss Game Studios Inc.	Midway Home Entertainment, Inc.	1998-12-18	2	Snowboard
+NSBP	Boss Game Studios Inc.	Midway Home Entertainment, Inc.	1999-03-12	2	Snowboard
+NSCE	Infogrames, Inc.	Infogrames, Inc.	1999-06-24	1	Platforms-Adventure
+NSCP	Infogrames, Inc.	Infogrames, Inc.	1998-12-04	1	Platforms-Adventure
+NSDB	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-09-03	1	Action-Adventure
+NSDD	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-09-03	1	Action-Adventure
+NSDE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-07-31	1	Action-Adventure
+NSDF	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-09-03	1	Action-Adventure
+NSDP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-09-03	1	Action-Adventure
+NSFE	Atari Games Corporation	Midway Home Entertainment, Inc.	1997-08-11	2	Car racing
+NSFP	Atari Games Corporation	Midway Home Entertainment, Inc.	1997-12-12	2	Car racing
+NSGE	TNS Co., Ltd.	Kemco	1999-05-31	1	Adventure
+NSGJ	TNS Co., Ltd.	Kemco	1999-08-13	1	Adventure
+NSGP	TNS Co., Ltd.	Kemco	1999-07-30	1	Adventure
+NSGX	TNS Co., Ltd.	Kemco	1999-07-30	1	Adventure
+NSGY	TNS Co., Ltd.	Kemco	1999-07-30	1	Adventure
+NSHJ	SETA Corporation	SETA Corporation	1996-06-23	1	Shogi
+NSIJ	Chunsoft	Chunsoft	2000-12-27	1	
+NSJJ	ASCII Entertainment Software, Inc.	ASCII Entertainment	1999-01-15	1	Football
+NSKE	Racdym	Atlus Co., Ltd.	1998-03-05	4	Snowboard
+NSKJ	Racdym	Atlus Co., Ltd.	1997-12-12	4	Snowboard
+NSKP	Racdym	Atlus Co., Ltd.	1998-04-23	4	Snowboard
+NSLE	Edge of Reality, Ltd.	Activision Publishing, Inc.	2000-11-21	1	Action
+NSME	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1996-09-26	1	Platforms
+NSMJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1996-06-23	1	Platforms
+NSMP	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-03-01	1	Platforms
+NSOE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1999	4	Basketball
+NSPE	Titus France SA	Titus France SA	1999-05-29	4	Action
+NSPP	Titus France SA	Titus France SA	1999-06-23	4	Action
+NSQE	Blizzard Entertainment Inc.	Nintendo Co., Ltd.	2000	2	Strategy
+NSQP	Blizzard Entertainment Inc.	Nintendo Co., Ltd.	2001-05-25	2	Strategy
+NSSJ	Banpresto	Banpresto	1998-07-17	2	3D Fighting
+NSTJ	SETA Corporation	SETA Corporation	1996-11-29	1	Golf
+NSUE	Sucker Punch Productions LLC	Ubi Soft Entertainment Software	1999-11-17	1	Platforms-Adventure
+NSUP	Sucker Punch Productions LLC	Ubi Soft Entertainment Software	1999-11-23	1	Platforms-Adventure
+NSVE	DMA Design Limited	Take-Two Interactive Software, Inc.	1998-01-10	1	Platforms
+NSVP	DMA Design Limited	Take-Two Interactive Software, Inc.	1998-11-01	1	Platforms
+NSWE	LucasArts	Playtronic Industrial Ltda.	1996-03-12	1	Action
+NSWJ	LucasArts	Playtronic Industrial Ltda.	1997-07-14	1	Action
+NSWP	LucasArts	Nintendo of Europe GmbH	1997-03-01	1	Action
+NSXE	MBL Research, Inc.	Electronic Arts	1999-11-24	2	Motorbike
+NSXP	MBL Research, Inc.	Electronic Arts	2000-02-01	2	Motorbike
+NSYE	TerraGlyph Interactive Studios, L.P.	THQ Inc.	2000-11-30	1	Adventure
+NSYP	TerraGlyph Interactive Studios, L.P.	THQ Inc.	2001-03-30	1	Adventure
+NSZE	Midway Games, Inc.	Midway Home Entertainment, Inc.	2001	4	American football
+NT2D	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998	4	FPS
+NT2E	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-10-21	4	FPS
+NT2J	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-06-18	4	FPS
+NT2P	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998	4	FPS
+NT2X	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998	4	FPS
+NT3J	Yuke's	Hudson Soft	1998-12-26	1	
+NT4E	Saffire, Inc	Electronic Arts	2000-02-29	4	Golf
+NT4P	Saffire, Inc	Electronic Arts	2000-05-05	4	Golf
+NT6J	SETA Corporation	SETA Corporation	1998-11-13	1	Puzzle game
+NT9E	Doki Denki Studios	Disney Interactive Studios, Inc.	2000-01-11	2	Platforms
+NT9P	Doki Denki Studios	Disney Interactive Studios, Inc.	2001-04-06	2	Platforms
+NTAD	Eurocom	Activision	2000-04-21	1	
+NTAE	Eurocom	Activision	2000-01-31	1	
+NTAF	Eurocom	Activision	2000-04-21	1	
+NTAP	Eurocom	Activision	2000-04-21	1	
+NTBJ	Locomotive Corporation	Takara	1999-10-01	1	
+NTCJ	Bottom Up	Bottom Up	1998-08-07	1	
+NTEA	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1998-11-30	2	Snowboard
+NTEE	Nintendo Co., Ltd.	Nintendo of America Inc.	1998-01-04	2	Snowboard
+NTEJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-02-28	2	Snowboard
+NTEP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1998-11-30	2	Snowboard
+NTFE	Edge of Reality, Ltd.	Activision Publishing, Inc.	2000-02-29	2	Skateboard
+NTFP	Edge of Reality, Ltd.	Activision Publishing, Inc.	2000	2	Skateboard
+NTHD	Travellers Tales Ltd.	Activision Publishing, Inc.	2000-04-02	1	Platforms-Adventure
+NTHE	Travellers Tales Ltd.	Activision Publishing, Inc.	1999-11-17	1	Platforms-Adventure
+NTHF	Travellers Tales Ltd.	Activision Publishing, Inc.	2000-04-02	1	Platforms-Adventure
+NTHP	Travellers Tales Ltd.	Activision Publishing, Inc.	2000-04-02	1	Platforms-Adventure
+NTID	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999	4	Wrestling
+NTIE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999-08-31	4	Wrestling
+NTIP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1999	4	Wrestling
+NTJE	VIS Entertainment Limited	NewKidCo, Inc.	2000	2	3D Fighting
+NTJP	VIS Entertainment Limited	Ubi Soft Entertainment Software	2000	2	3D Fighting
+NTKE	Acclaim Studios Austin	Acclaim Entertainment, Inc.	2000-08-30	4	FPS
+NTKP	Acclaim Studios Austin	Acclaim Entertainment, Inc.	2000-09-08	4	FPS
+NTME	Treasure Co., Ltd.	Nintendo Co., Ltd.	1997-01-10	1	Platforms
+NTMJ	Treasure Co., Ltd.	Nintendo Co., Ltd.	1997-06-27	1	Platforms
+NTMP	Treasure Co., Ltd.	Nintendo of Europe GmbH	1998-01-15	1	Platforms
+NTNE	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-08-31	4	Tennis
+NTNP	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1998-11-01	4	Tennis
+NTOJ	Yuke's	Hudson Soft	1998-01-04	1	
+NTPE	H2O Interactive	Nintendo of America Inc.	1997-11-08	2	Puzzle game
+NTPP	H2O Interactive	Nintendo of Europe GmbH	1998-02-01	2	Puzzle game
+NTQE	Edge of Reality, Ltd.	Activision Publishing, Inc.	2001-08-21	2	Skateboard
+NTQP	Edge of Reality, Ltd.	Activision Publishing, Inc.	2001-10-12	2	Skateboard
+NTRJ	Boss Game Studios Inc.	Kemco	1997-12-05	2	Car racing
+NTRP	Boss Game Studios Inc.	Kemco	1997-11-01	2	Car racing
+NTSJ	Hudson Soft Company, Ltd.	GAGA Communications Inc.	1998-10-09	4	Tennis
+NTSP	Hudson Soft Company, Ltd.	GAGA Communications Inc.	1999	4	Tennis
+NTTE	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-08-31	1	Platforms
+NTTP	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-10-24	1	Platforms
+NTUD	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1997-03-01	1	FPS
+NTUE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1997-02-28	1	FPS
+NTUJ	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1997-05-30	1	FPS
+NTUP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1997-03-01	1	FPS
+NTWJ	Hudson Soft Company, Ltd.	Bandai Co., Ltd.	1997-12-19	4	Party games
+NTXP	Zed Two Game Design Studio	Infogrames, Inc.	2000-08-01	1	Platforms
+NUBJ	Bandai Co., Ltd.	Bandai Co., Ltd.	1997-07-16	2	RPG
+NUMJ	Pack-In-Video Co., Ltd	Victor Interactive Software, Inc.	2000-05-26	1	Fishing
+NUTJ	Pack-In-Video Co., Ltd	Victor Interactive Software, Inc.	1998-11-27	1	Fishing
+NV2J	Japan System Supply	Japan System Supply	1998-12-25	1	Platforms
+NV3E	Codemasters	Midway Home Entertainment, Inc.	1999-03-24	8	Arcade racing
+NV3P	Codemasters	Codemasters	1999-04-30	8	Arcade racing
+NV8D	Luxoflux Corp.	Activision Publishing, Inc.	1998-06-26	4	Action
+NV8E	Luxoflux Corp.	Activision Publishing, Inc.	1998-05-31	4	Action
+NV8F	Luxoflux Corp.	Activision Publishing, Inc.	1998-06-26	4	Action
+NV8J	Luxoflux Corp.	Activision Publishing, Inc.	1998-11-12	4	Action
+NV8P	Luxoflux Corp.	Activision Publishing, Inc.	1998-06-26	4	Action
+NVBJ	Visco Corporation	Visco Corporation	2000-04-28	1	Fishing
+NVCE	Titus France SA	Titus France SA	1998-10-06	4	Chess
+NVCP	Titus France SA	Titus France SA	1998	4	Chess
+NVGE	Luxoflux Corp.	Activision Publishing, Inc.	2000-02-02	4	Action
+NVGJ	Luxoflux Corp.	Activision Publishing, Inc.		4	Action
+NVGP	Luxoflux Corp.	Activision Publishing, Inc.	2000-02-25	4	Action
+NVLE	Eden Studios	Infogrames, Inc.	1999-08-31	2	Car racing
+NVLP	Eden Studios	Infogrames, Inc.	1998-12-07	2	Car racing
+NVPJ	AKI Corporation	Asmik Ace Entertainment, Inc.	1997-12-18	4	Wrestling
+NVRE	Celeris Inc.	Crave Entertainment	1998-12-17	2	Pool/Snooker
+NVRP	Celeris Inc.	Crave Entertainment	1998	2	Pool/Snooker
+NVYJ	Eden Studios	Spike Co., Ltd.	1999-10-14	2	Car racing
+NVYP	Eden Studios	Infogrames, Inc.	1998-12-07	2	Car racing
+NW2E	Asmik Ace Entertainment, Inc.	THQ Inc.	1998-10-26	4	Wrestling
+NW2P	Asmik Ace Entertainment, Inc.	THQ Inc.	1998-11-30	4	Wrestling
+NW3E	Inland Productions, Inc.	THQ Inc.	1999-10-02	4	Wrestling
+NW4E	Asmik Ace Entertainment, Inc.	THQ Inc.	2000-11-17	4	Wrestling
+NW4P	Asmik Ace Entertainment, Inc.	THQ Inc.	2000-12-15	4	Wrestling
+NW8E	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997-03-12	4	Ice hockey
+NW8P	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997	4	Ice hockey
+NWAE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997	2	3D Fighting
+NWAP	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997	2	3D Fighting
+NWBE	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-07-31	4	Mind games
+NWBJ	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-08-28	4	Mind games
+NWBP	Iguana Entertainment, Inc.	Acclaim Entertainment, Inc.	1998-08-01	4	Mind games
+NWCJ	SETA Corporation	Midway Home Entertainment, Inc.	1997-11-28	1	Action
+NWDE	Omega Force	Koei Co., Ltd.	1999	4	Infiltration
+NWDJ	Omega Force	Koei Co., Ltd.	1999	4	Infiltration
+NWDP	Omega Force	Koei Co., Ltd.	1999	4	Infiltration
+NWFE	GameTek (FL), Inc.	Take-Two Interactive Software, Inc.	1997-02-12	3	Quizz/Trivia game
+NWGE	Williams Entertainment, Inc.	Midway Home Entertainment, Inc.	1996-11-11	4	Ice hockey
+NWGJ	Williams Entertainment, Inc.	Midway Home Entertainment, Inc.	1998-02-28	4	Ice hockey
+NWGP	Williams Entertainment, Inc.	Midway Home Entertainment, Inc.	1997-03-01	4	Ice hockey
+NWID	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	2000-03-03	4	Wrestling
+NWIE	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	2000-01-31	4	Wrestling
+NWIP	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	2000-03-03	4	Wrestling
+NWKD	Silicon Dreams	THQ / SouthPeak Interactive		4	
+NWKF	Silicon Dreams	THQ / SouthPeak Interactive		4	
+NWKX	Silicon Dreams	THQ / SouthPeak Interactive	2000-11-10	4	
+NWLE	T&E Soft, Inc.	Nintendo of America Inc.	1998-07-29	1	Golf
+NWLJ	T&E Soft, Inc.	Nintendo of America Inc.	1998	1	Golf
+NWLP	T&E Soft, Inc.	Nintendo of Europe GmbH	1998-08-24	1	Golf
+NWME	Kodiak Interactive Software Studios, Inc.	Electronic Arts	1999-08-31	4	Wrestling
+NWMP	Kodiak Interactive Software Studios, Inc.	Electronic Arts	1999	4	Wrestling
+NWNE	Asmik Ace Entertainment, Inc.	THQ Inc.	1997-11-28	4	Wrestling
+NWNP	Asmik Ace Entertainment, Inc.	THQ Inc.	1997	4	Wrestling
+NWOE	Boss Game Studios Inc.	Midway Home Entertainment, Inc.	1999-05-31	2	Car racing
+NWOP	Boss Game Studios Inc.	Midway Home Entertainment, Inc.	1999-11-05	2	Car racing
+NWPE	Psygnosis Limited	Midway Home Entertainment, Inc.	1998-03-11	4	Futuristic racing
+NWPP	Psygnosis Limited	Midway Home Entertainment, Inc.	1999-02-05	4	Futuristic racing
+NWQE	Genki Co., Ltd.	SouthPeak Interactive LLC	2000-06-22	4	Car racing
+NWQJ	Genki Co., Ltd.	SouthPeak Interactive LLC	1999-08-06	4	Car racing
+NWRE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1996-05-11	2	Waterski
+NWRJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1996-09-27	2	Waterski
+NWRP	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-04-29	2	Waterski
+NWSE	Konami Osaka	Konami Co., Ltd.	1998-08-21	4	Football
+NWSJ	Konami Osaka	Konami Co., Ltd.	1998-06-04	4	Football
+NWSP	Konami Osaka	Konami Co., Ltd.	1998-09-01	4	Football
+NWTE	Zed Two Game Design Studio	Ocean Software Ltd.	1998-12-06	2	Puzzle game
+NWTJ	Zed Two Game Design Studio	Imagineer Co., Ltd.	1998-11-27	2	Puzzle game
+NWTP	Zed Two Game Design Studio	Ocean Software Ltd.	1998-06-16	2	Puzzle game
+NWUP	Team17 Software Limited	Infogrames, Inc.	2000	4	Strategy
+NWVE	Kodiak Interactive Software Studios, Inc.	Electronic Arts	2000-12-12	2	Wrestling
+NWWE	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998-11-08	4	Wrestling
+NWWP	Acclaim Studios Salt Lake City	Acclaim Entertainment, Inc.	1998	4	Wrestling
+NWXE	Asmik Ace Entertainment, Inc.	THQ Inc.	1999-10-31	4	Wrestling
+NWXJ	Asmik Ace Entertainment, Inc.	Asmik Ace Entertainment, Inc.	2000-09-15	4	Wrestling
+NWXP	Asmik Ace Entertainment, Inc.	THQ Inc.	1999-10-13	4	Wrestling
+NWZE	Konami Osaka	Konami Co., Ltd.	2000-02-18	4	Basketball
+NWZP	Konami Osaka	Konami Co., Ltd.	2000-05-01	4	Basketball
+NX2E	Crystal Dynamics, Inc.	Midway Home Entertainment, Inc.	1998-08-31	1	Platforms
+NX2P	Crystal Dynamics, Inc.	Midway Home Entertainment, Inc.	1999-02-26	1	Platforms
+NX3E	Crystal Dynamics, Inc.	Crave Entertainment	1999-08-31	1	Platforms
+NX3P	Crystal Dynamics, Inc.	Crave Entertainment	2000-07-24	1	Platforms
+NX3X	Crystal Dynamics, Inc.	Crave Entertainment	2000-07-24	1	Platforms
+NXFE	Saffire, Inc	Titus France SA	1999-12-14	4	3D Fighting
+NXFP	Saffire, Inc	Titus France SA	1999-12-17	4	3D Fighting
+NXGE	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997-01-17	4	Basketball
+NXGP	Midway Games, Inc.	Midway Home Entertainment, Inc.	1997-05-12	4	Basketball
+NXOE	Midway Games, Inc.	Midway Home Entertainment, Inc.	2000-10-19	4	Car racing
+NY2E	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-10-31	1	Platforms
+NY2P	Ubi Soft Entertainment Software	Ubi Soft Entertainment Software	1999-10-29	1	Platforms
+NYKJ	Athena	Athena	1999-10-22	1	
+NYPE	High Voltage Software, Inc.	Midway Home Entertainment, Inc.	1999	1	Arcade
+NYPP	High Voltage Software, Inc.	Midway Home Entertainment, Inc.		1	Arcade
+NYSE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-10-03	1	Platforms
+NYSJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1997-12-21	1	Platforms
+NYSP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1998-05-10	1	Platforms
+NYWE	Pack-In-Video Co., Ltd	Natsume, Inc.	1999-11-30	1	Management
+NYWJ	Pack-In-Video Co., Ltd	Natsume, Inc.	1999-04-05	1	Management
+NZGE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-11-23	1	Action-Adventure
+NZLJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	1998-11-21	1	Action-Adventure
+NZLP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	1998-12-11	1	Action-Adventure
+NZOE	Climax	Crave Entertainment	2000-01-03	1	Action
+NZSE	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-10-26	1	Action-Adventure
+NZSJ	Nintendo Co., Ltd.	Nintendo Co., Ltd.	2000-04-27	1	Action-Adventure
+NZSP	Nintendo Co., Ltd.	Nintendo of Europe GmbH	2000-11-17	1	Action-Adventure
